@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Lộ Trình Phát Triển - FuturePath</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#1a1a1a;
+line-height:1.9;
+}
+
+/* HEADER */
+.header{
+padding:100px 20px 60px 20px;
+text-align:center;
+background:linear-gradient(to bottom,#ffffff,#eef4ff);
+}
+
+.header h1{
+font-size:44px;
+color:#0056ff;
+margin-bottom:20px;
+}
+
+.header p{
+font-size:20px;
+max-width:900px;
+margin:auto;
+color:#444;
+}
+
+/* SECTION */
+.section{
+max-width:1100px;
+margin:auto;
+padding:80px 20px;
+}
+
+.section h2{
+font-size:30px;
+color:#8f00ff;
+margin-bottom:30px;
+text-align:center;
+}
+
+/* TIMELINE */
+.timeline{
+position:relative;
+margin-top:50px;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:50%;
+width:4px;
+background:#0056ff;
+top:0;
+bottom:0;
+transform:translateX(-50%);
+}
+
+.milestone{
+position:relative;
+width:50%;
+padding:30px 40px;
+}
+
+.milestone.left{
+left:0;
+text-align:right;
+}
+
+.milestone.right{
+left:50%;
+}
+
+.milestone .content{
+background:#f8fbff;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.milestone h3{
+color:#0056ff;
+margin-bottom:15px;
+}
+
+.milestone::after{
+content:"";
+position:absolute;
+top:35px;
+width:18px;
+height:18px;
+background:#8f00ff;
+border-radius:50%;
+z-index:1;
+}
+
+.milestone.left::after{
+right:-9px;
+}
+
+.milestone.right::after{
+left:-9px;
+}
+
+/* FUTURE BOX */
+.future{
+margin-top:80px;
+background:#eef4ff;
+padding:50px;
+border-radius:25px;
+text-align:center;
+}
+
+.future h2{
+color:#0056ff;
+margin-bottom:20px;
+}
+
+/* FOOTER */
+.footer{
+text-align:center;
+padding:60px 20px;
+font-size:18px;
+color:#444;
+}
+
+button{
+margin-top:30px;
+padding:15px 40px;
+border:none;
+border-radius:40px;
+font-size:18px;
+background:linear-gradient(45deg,#0056ff,#8f00ff);
+color:white;
+cursor:pointer;
+transition:0.4s;
+}
+
+button:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 25px rgba(0,86,255,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>Lộ Trình Phát Triển 5 Năm</h1>
+<p>
+FuturePath AI được xây dựng theo chiến lược từng bước,
+đảm bảo tính khả thi, khả năng mở rộng và tác động bền vững.
+</p>
+</div>
+
+<div class="section">
+
+<h2>Kế Hoạch Triển Khai</h2>
+
+<div class="timeline">
+
+<div class="milestone left">
+<div class="content">
+<h3>Năm 1 – Phiên bản thử nghiệm</h3>
+<p>
+Phát triển nền tảng web cơ bản,
+tích hợp API AI miễn phí,
+triển khai thí điểm tại một số trường THPT.
+</p>
+</div>
+</div>
+
+<div class="milestone right">
+<div class="content">
+<h3>Năm 2 – Mở rộng dữ liệu</h3>
+<p>
+Xây dựng cơ sở dữ liệu nghề nghiệp chi tiết,
+tối ưu thuật toán đề xuất,
+hợp tác với trung tâm hướng nghiệp.
+</p>
+</div>
+</div>
+
+<div class="milestone left">
+<div class="content">
+<h3>Năm 3 – Ứng dụng chính thức</h3>
+<p>
+Ra mắt phiên bản hoàn chỉnh,
+có hệ thống tài khoản cá nhân hóa,
+báo cáo phân tích nâng cao.
+</p>
+</div>
+</div>
+
+<div class="milestone right">
+<div class="content">
+<h3>Năm 4 – Mở rộng toàn quốc</h3>
+<p>
+Hợp tác với các sở giáo dục,
+tích hợp dữ liệu thị trường lao động,
+triển khai trên diện rộng.
+</p>
+</div>
+</div>
+
+<div class="milestone left">
+<div class="content">
+<h3>Năm 5 – Hệ sinh thái quốc gia</h3>
+<p>
+Phát triển thành nền tảng định hướng
+liên kết giáo dục – doanh nghiệp – thị trường lao động.
+</p>
+</div>
+</div>
+
+</div>
+
+<div class="future">
+<h2>Tầm Nhìn Dài Hạn</h2>
+<p>
+FuturePath AI hướng tới xây dựng một xã hội
+trong đó mỗi cá nhân được phát triển đúng với thiên phú của mình,
+giảm lãng phí nguồn lực và nâng cao chất lượng nhân lực quốc gia.
+</p>
+</div>
+
+</div>
+
+<div class="footer">
+FuturePath AI – Định hướng hôm nay, phát triển ngày mai.
+<br>
+<button onclick="location.href='index.html'">
+Quay về trang chính
+</button>
+</div>
+
+</body>
+</html>

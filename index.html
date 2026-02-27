@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>FuturePath AI</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#1a1a1a;
+overflow:hidden;
+}
+
+/* ===== HERO ===== */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+position:relative;
+}
+
+/* HÌNH NỀN MỀM PHÍA SAU */
+.hero::before{
+content:"";
+position:absolute;
+width:600px;
+height:600px;
+background:radial-gradient(circle,#e3f2ff,transparent 70%);
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+z-index:-1;
+animation:pulse 6s infinite alternate;
+}
+
+@keyframes pulse{
+from{transform:translate(-50%,-50%) scale(0.9);}
+to{transform:translate(-50%,-50%) scale(1.1);}
+}
+
+h1{
+font-size:70px;
+color:#0056ff;
+margin-bottom:30px;
+letter-spacing:2px;
+opacity:0;
+animation:fadeIn 1.5s forwards;
+}
+
+p{
+font-size:24px;
+max-width:800px;
+line-height:1.8;
+margin-bottom:50px;
+opacity:0;
+animation:fadeIn 1.5s forwards 0.8s;
+}
+
+button{
+padding:18px 60px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#0056ff,#8f00ff);
+color:white;
+cursor:pointer;
+transition:0.4s;
+opacity:0;
+animation:fadeIn 1.5s forwards 1.5s;
+}
+
+button:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 30px rgba(0,86,255,0.3);
+}
+
+@keyframes fadeIn{
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<h1>FuturePath AI</h1>
+
+<p>
+Một hệ sinh thái định hướng thiên phú cá nhân bằng trí tuệ nhân tạo,
+giúp người trẻ hiểu rõ năng lực cốt lõi của mình
+trước khi đưa ra quyết định quan trọng cho tương lai.
+</p>
+
+<button onclick="location.href='van-de.html'">
+Khám phá vấn đề
+</button>
+</div>
+
+</body>
+</html>

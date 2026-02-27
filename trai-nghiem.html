@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trải Nghiệm AI - FuturePath</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#ffffff;
+color:#1a1a1a;
+line-height:1.8;
+}
+
+/* NAVBAR */
+.navbar{
+width:100%;
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ffffff;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar a{
+text-decoration:none;
+color:#0056ff;
+font-weight:600;
+margin-left:20px;
+}
+
+/* HEADER */
+.header{
+text-align:center;
+padding:80px 20px 40px 20px;
+background:linear-gradient(to bottom,#ffffff,#f3f8ff);
+}
+
+.header h1{
+color:#0056ff;
+font-size:40px;
+margin-bottom:20px;
+}
+
+.header p{
+max-width:900px;
+margin:auto;
+color:#444;
+font-size:18px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+max-width:1100px;
+margin:60px auto;
+padding:0 20px;
+}
+
+.card{
+padding:25px;
+border-radius:20px;
+background:#f8fbff;
+cursor:pointer;
+transition:0.4s;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 30px rgba(0,86,255,0.15);
+}
+
+.card.active{
+grid-column:span 2;
+background:#eef4ff;
+}
+
+.card h3{
+color:#0056ff;
+margin-bottom:15px;
+}
+
+.detail{
+display:none;
+margin-top:15px;
+font-size:16px;
+color:#333;
+}
+
+/* CHAT */
+.chatbox{
+max-width:900px;
+margin:80px auto;
+padding:40px;
+border-radius:25px;
+background:#f4f9ff;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.chatbox h2{
+color:#8f00ff;
+margin-bottom:20px;
+}
+
+.message{
+margin-bottom:15px;
+padding:15px;
+border-radius:10px;
+}
+
+.user{
+background:#e3f2ff;
+}
+
+.ai{
+background:#ffffff;
+border-left:4px solid #0056ff;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-top:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+margin-top:15px;
+padding:12px 35px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#0056ff,#8f00ff);
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 20px rgba(0,86,255,0.3);
+}
+
+/* NEXT SECTION */
+.next-section{
+text-align:center;
+padding:80px 20px;
+background:#ffffff;
+}
+
+.next-section h2{
+color:#0056ff;
+margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div><strong>FuturePath AI</strong></div>
+<div>
+<a href="giai-phap.html">Giải pháp</a>
+<a href="tac-dong.html">Tác động</a>
+<a href="lo-trinh.html">Lộ trình</a>
+</div>
+</div>
+
+<div class="header">
+<h1>Trải Nghiệm Phân Tích Thiên Phú</h1>
+<p>
+Hãy khám phá cấu trúc năng lực của bạn thông qua lựa chọn thiên phú
+và tương tác với hệ thống tư vấn AI mô phỏng.
+</p>
+</div>
+
+<div class="grid">
+
+<div class="card" onclick="expand(this)">
+<h3>Thiên phú Phân tích – Logic</h3>
+<div class="detail">
+Bạn có khả năng nhìn thấy cấu trúc trong vấn đề phức tạp.
+Định hướng phù hợp: Công nghệ, Khoa học dữ liệu, Tài chính, Kỹ thuật.
+Khuyến nghị: Học lập trình, tư duy thuật toán, tham gia dự án thực tế.
+</div>
+</div>
+
+<div class="card" onclick="expand(this)">
+<h3>Thiên phú Sáng tạo – Nghệ thuật</h3>
+<div class="detail">
+Bạn nhạy cảm với hình ảnh, ý tưởng và cảm xúc.
+Định hướng phù hợp: Thiết kế, Marketing, Truyền thông, Nội dung số.
+Khuyến nghị: Xây dựng portfolio, rèn tư duy kể chuyện.
+</div>
+</div>
+
+<div class="card" onclick="expand(this)">
+<h3>Thiên phú Lãnh đạo – Ảnh hưởng</h3>
+<div class="detail">
+Bạn có khả năng tổ chức và truyền cảm hứng.
+Định hướng phù hợp: Quản trị, Khởi nghiệp, Điều hành dự án.
+Khuyến nghị: Học kỹ năng giao tiếp và chiến lược dài hạn.
+</div>
+</div>
+
+<div class="card" onclick="expand(this)">
+<h3>Thiên phú Thể chất – Hành động</h3>
+<div class="detail">
+Bạn mạnh về hành động và môi trường thực tế.
+Định hướng phù hợp: Thể thao, Quân đội, Công tác cộng đồng.
+Khuyến nghị: Rèn kỷ luật và kỹ năng phối hợp nhóm.
+</div>
+</div>
+
+</div>
+
+<div class="chatbox">
+<h2>Tư vấn AI mô phỏng</h2>
+
+<div id="chat">
+<div class="message ai">
+Xin chào. Bạn đang phân vân điều gì về tương lai của mình?
+</div>
+</div>
+
+<input type="text" id="userInput" placeholder="Nhập câu hỏi...">
+<button onclick="sendMessage()">Gửi</button>
+
+</div>
+
+<div class="next-section">
+<h2>Sẵn sàng xem tác động của giải pháp này?</h2>
+<button onclick="location.href='tac-dong.html'">
+Xem tác động xã hội →
+</button>
+</div>
+
+<script>
+function expand(card){
+document.querySelectorAll('.card').forEach(c=>{
+c.classList.remove('active');
+c.querySelector('.detail').style.display="none";
+});
+card.classList.add('active');
+card.querySelector('.detail').style.display="block";
+}
+
+function sendMessage(){
+let input=document.getElementById("userInput");
+let chat=document.getElementById("chat");
+
+if(input.value.trim()!=""){
+
+let userMsg=document.createElement("div");
+userMsg.className="message user";
+userMsg.innerText=input.value;
+chat.appendChild(userMsg);
+
+let aiMsg=document.createElement("div");
+aiMsg.className="message ai";
+aiMsg.innerText="Dựa trên chia sẻ của bạn, hệ thống khuyên bạn nên thử nghiệm môi trường thực tế sớm và tập trung phát triển điểm mạnh cốt lõi thay vì chạy theo xu hướng.";
+chat.appendChild(aiMsg);
+
+input.value="";
+chat.scrollTop=chat.scrollHeight;
+}
+}
+</script>
+
+</body>
+</html>
